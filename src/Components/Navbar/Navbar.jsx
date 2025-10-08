@@ -8,7 +8,9 @@ const Navbar = () => {
         <li className='ml-2'>Installation</li>
     </>
     return (
-        <div className="navbar bg-base-100 shadow-sm w-[1200px] mx-auto">
+        <div className="shadow-sm bg-white">
+
+        <div className="navbar bg-base-100 lg:w-[1200px] mx-auto">
             <div className="navbar-start">
                 <div className="dropdown">
                     <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
@@ -31,6 +33,7 @@ const Navbar = () => {
             <div className="navbar-end">
                 <a className="bg-gradient-to-l from-[#9f62f2] to-[#632ee3] flex p-2 rounded-lg text-white font-semibold"><span><img className='h-5 w-5 mr-2' src={image} alt="" /></span>Contribute</a>
             </div>
+        </div>
         </div>
     );
 };
