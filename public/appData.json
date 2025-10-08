@@ -1,0 +1,146 @@
+[
+  {
+    "image": "https://cdn.example.com/app1.jpg",
+    "title": "PixelMaster Pro",
+    "companyName": "Visionary Labs",
+    "id": 1,
+    "description": "PixelMaster Pro is an advanced photo editing application designed for both beginners and professionals. It features a powerful AI-based retouch system, one-tap color correction, and layer-based editing tools. Users can easily enhance portraits, remove backgrounds, and add cinematic filters. The intuitive UI ensures a smooth workflow even on low-end devices.",
+    "size": 145,
+    "reviews": 24100,
+    "ratingAvg": 4.6,
+    "downloads": 520000,
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 6900 },
+      { "name": "5 star", "count": 14400 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app2.jpg",
+    "title": "TaskFlow Manager",
+    "companyName": "CodeSphere Inc.",
+    "id": 2,
+    "description": "TaskFlow Manager is a productivity app built to simplify team collaboration and personal task management. It allows users to create boards, assign tasks, set deadlines, and track real-time progress. The built-in analytics dashboard helps monitor productivity trends and improve workflow efficiency. It integrates seamlessly with Slack, Google Calendar, and Trello.",
+    "size": 82,
+    "reviews": 18900,
+    "ratingAvg": 4.4,
+    "downloads": 410000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 6400 },
+      { "name": "5 star", "count": 9500 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app3.jpg",
+    "title": "FitTrack Daily",
+    "companyName": "ActiveWorks",
+    "id": 3,
+    "description": "FitTrack Daily helps users maintain a healthy lifestyle through smart tracking and personalized workout plans. It offers detailed fitness analytics, calorie tracking, water reminders, and guided yoga sessions. The app syncs with wearable devices to monitor steps, sleep, and heart rate. It also includes a community section for motivation and progress sharing.",
+    "size": 120,
+    "reviews": 35600,
+    "ratingAvg": 4.7,
+    "downloads": 780000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 3200 },
+      { "name": "4 star", "count": 9700 },
+      { "name": "5 star", "count": 21300 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app4.jpg",
+    "title": "NoteEase",
+    "companyName": "MindSpace Studio",
+    "id": 4,
+    "description": "NoteEase is a modern digital notebook app that lets users take beautiful, organized notes effortlessly. It supports handwriting, voice memos, and cloud sync. The app’s advanced search feature allows instant access to any note by keyword or tag. With elegant themes, offline mode, and end-to-end encryption, it’s perfect for students and professionals alike.",
+    "size": 68,
+    "reviews": 16700,
+    "ratingAvg": 4.5,
+    "downloads": 340000,
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 10000 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app5.jpg",
+    "title": "LangMaster AI",
+    "companyName": "LinguaSoft",
+    "id": 5,
+    "description": "LangMaster AI is an intelligent language learning app that adapts to your skill level using real-time speech recognition. It offers personalized lessons, pronunciation correction, and conversation simulations. The app supports 15+ languages, including English, Spanish, and Japanese. Interactive quizzes and gamified challenges keep learning fun and engaging.",
+    "size": 156,
+    "reviews": 29800,
+    "ratingAvg": 4.8,
+    "downloads": 910000,
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2500 },
+      { "name": "4 star", "count": 8800 },
+      { "name": "5 star", "count": 17300 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app6.jpg",
+    "title": "SoundZen Relax",
+    "companyName": "CalmCore Media",
+    "id": 6,
+    "description": "SoundZen Relax provides a curated collection of ambient music, nature sounds, and guided meditation sessions to help users reduce stress and improve sleep quality. The app features a mood-based playlist generator and customizable timers. It’s designed for meditation, studying, and focus sessions with a minimal, soothing interface.",
+    "size": 104,
+    "reviews": 21000,
+    "ratingAvg": 4.6,
+    "downloads": 560000,
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2300 },
+      { "name": "4 star", "count": 6900 },
+      { "name": "5 star", "count": 12600 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app7.jpg",
+    "title": "FinancePro Tracker",
+    "companyName": "Finlytics",
+    "id": 7,
+    "description": "FinancePro Tracker is a comprehensive expense management tool that helps users take control of their personal and business finances. It provides category-based budgeting, automatic expense tracking via bank sync, and smart insights to optimize spending. Users can export reports in PDF or Excel and get monthly summaries of their financial habits.",
+    "size": 93,
+    "reviews": 17800,
+    "ratingAvg": 4.3,
+    "downloads": 390000,
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 1100 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 5700 },
+      { "name": "5 star", "count": 7700 }
+    ]
+  },
+  {
+    "image": "https://cdn.example.com/app8.jpg",
+    "title": "GameBoostX",
+    "companyName": "HyperEdge Tech",
+    "id": 8,
+    "description": "GameBoostX is a mobile performance optimizer built for gamers. It enhances system speed, clears background junk, and ensures smoother FPS in heavy games like PUBG and COD Mobile. The app includes a real-time temperature monitor, RAM cleaner, and GPU tuner. It’s a must-have for gamers seeking peak performance and zero lag.",
+    "size": 72,
+    "reviews": 26500,
+    "ratingAvg": 4.7,
+    "downloads": 830000,
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 8200 },
+      { "name": "5 star", "count": 14100 }
+    ]
+  }
+]
