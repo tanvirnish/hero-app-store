@@ -142,7 +142,7 @@ const InstalledApps = () => {
                                             />
                                             {app.ratingAvg}
                                         </p>
-                                        <p>{app.size} MB</p>
+                                        <p>{app.size}</p>
                                     </div>
                                 </div>
                             </div>
