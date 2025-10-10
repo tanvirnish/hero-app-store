@@ -14,7 +14,7 @@ Users can browse through different apps and install the ones they like, all from
 
 ## Functionality
 - **JavaScript**  
-- **React**  
+- **React -**  
 - **React Router**  
 - **React Toastify**
 - **React Recharts**
