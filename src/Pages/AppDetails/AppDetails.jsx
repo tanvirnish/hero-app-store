@@ -1,20 +1,14 @@
-import React, { useState, useEffect } from "react";
+import React, { useEffect, useState } from "react";
 import { useParams } from "react-router";
 import useApps from "../../Hooks/useApps";
 import Loader from "../../Components/Loader/Loader";
+import ErrorApp from "../../Pages/ErrorApp/ErrorApp";
 import downloadPng from '../../assets/icon-downloads.png';
 import starPng from '../../assets/icon-ratings.png';
 import reviewPng from '../../assets/icon-review.png';
 import { toast, Toaster } from "react-hot-toast";
-import ErrorApp from "../../Pages/ErrorApp/ErrorApp";
-import {
-    BarChart,
-    Bar,
-    XAxis,
-    YAxis,
-    CartesianGrid,
-    ResponsiveContainer,
-} from "recharts";
+
+import RatingsChart from "./RatingsChart/RatingsChart"; 
 
 const AppDetails = () => {
     const { id } = useParams();
@@ -50,6 +44,8 @@ const AppDetails = () => {
     return (
         <div className="max-w-[1200px] mx-auto">
             <Toaster position="top-right" reverseOrder={false} />
+
+      
             <div className="flex flex-col lg:flex-row gap-4 lg:gap-6 mt-10 mb-20 px-4 sm:px-6 lg:px-10">
                 <div className="flex justify-center lg:justify-start w-full lg:w-1/4 mb-4 lg:mb-0">
                     <img
@@ -96,37 +92,16 @@ const AppDetails = () => {
                     </button>
                 </div>
             </div>
-
-            <div className=" px-2 lg:px-10 mb-10 border-t border-b border-gray-500 py-6">
+ 
+            <div className="px-2 lg:px-10 mb-10 border-t border-b border-gray-500 py-6">
                 <h1 className="font-semibold text-2xl mb-5">Ratings</h1>
-                <div className="h-[400px] w-full">
-                    <ResponsiveContainer width="100%" height="100%">
-                        <BarChart
-                            data={app.ratings}
-                            layout="vertical"
-                            margin={{ top: 20, right: 20, bottom: 20, left: 10 }}
-                        >
-                            <CartesianGrid stroke="#f5f5f5" vertical={false} horizontal={false} />
-                            <XAxis type="number" tickLine={false} axisLine={false} />
-                            <YAxis dataKey="name" type="category" reversed tickLine={false} axisLine={false} />
-                            <Bar
-                                dataKey="count"
-                                fill="#FF8811"
-                                barSize={30}
-                                isAnimationActive={false}
-                                cursor="default"
-                                shape={(props) => <rect {...props} />}
-                            />
-                        </BarChart>
-                    </ResponsiveContainer>
-                </div>
+                <RatingsChart ratings={app.ratings} />
             </div>
+        
             <div className="">
                 <h1 className="font-semibold text-2xl mb-5 px-4 sm:px-6 lg:px-10">Description</h1>
                 <p className="text-gray-700 text-justify px-4 sm:px-6 lg:px-10 mb-20">
                     {app.description}
-                   
-
                 </p>
             </div>
         </div>
