@@ -1,4 +1,9 @@
 import React from 'react';
+import logoImg from "../../assets/logo.png";
+import xImg from "../../assets/x.png";
+import fbImg from "../../assets/fb.png";
+import instaImg from "../../assets/insta.png";
+import mailImg from "../../assets/mail.png";
 
 const Footer = () => {
     return (
@@ -8,7 +13,7 @@ const Footer = () => {
 
                 <div className="md:col-span-2 max-w-[300px] pl-4 md:pl-0">
                     <h3 className="text-xl font-semibold mb-4 flex">
-                        <span><img className="w-6 h-6 mr-2" src="../src/assets/logo.png" alt="" /></span>
+                        <span><img className="w-6 h-6 mr-2" src={logoImg} alt="" /></span>
                         HERO.IO
                     </h3>
                     <p className="text-gray-400 text-sm leading-relaxed text-justify">
@@ -39,10 +44,10 @@ const Footer = () => {
                 <div className="pl-4 md:pl-0">
                     <h3 className="font-semibold mb-4">Social Links</h3>
                     <ul className="space-y-2 text-gray-400 text-sm">
-                        <li className='flex gap-2'><span><img src="../src/assets/FooterImg/x.png" alt="" /></span>hero.io.app</li>
-                        <li className='flex gap-2'><span><img src="../src/assets/FooterImg/fb.png" alt="" /></span>hero.io.app</li>
-                        <li className='flex gap-2'><span><img src="../src/assets/FooterImg/insta.png" alt="" /></span>hero.io.app</li>
-                        <li className='flex gap-2'><span><img src="../src/assets/FooterImg/mail.png" alt="" /></span>support@hero.com</li>
+                        <li className='flex gap-2'><span><img src={xImg} alt="" /></span>hero.io.app</li>
+                        <li className='flex gap-2'><span><img src={fbImg} alt="" /></span>hero.io.app</li>
+                        <li className='flex gap-2'><span><img src={instaImg} alt="" /></span>hero.io.app</li>
+                        <li className='flex gap-2'><span><img src={mailImg} alt="" /></span>support@hero.com</li>
                     </ul>
                 </div>
 
