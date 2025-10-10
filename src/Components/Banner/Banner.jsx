@@ -2,6 +2,13 @@ import React from 'react';
 import heroImg from '../../assets/hero.png';
 import appStore from '../../assets/appstore.png';
 import playStore from '../../assets/playstore.png';
+const handlePlayStore = () => {
+    window.open("https://play.google.com/store/games?hl=en", "_blank");
+};
+
+const handleAppStore = () => {
+    window.open("https://www.apple.com/app-store/", "_blank");
+};
 
 
 
@@ -22,12 +29,18 @@ const Banner = () => {
                     </p>
 
                     <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
-                        <button className="flex items-center justify-center gap-2 px-6 py-3 bg-[#d2d2d2] border border-gray-400 rounded-lg hover:bg-[#dfdbdb] w-[200px] sm:w-auto">
+                        <button
+                            onClick={handlePlayStore}
+                            className="flex items-center justify-center gap-2 px-6 py-3 bg-[#d2d2d2] border border-gray-400 rounded-lg hover:bg-[#dfdbdb] w-[200px] sm:w-auto"
+                        >
                             <img src={playStore} alt="Play Store" className="w-6" />
                             Google Play
                         </button>
 
-                        <button className="flex items-center justify-center gap-2 px-6 py-3 bg-[#d2d2d2] border border-gray-400 rounded-lg hover:bg-[#dfdbdb] w-[200px] sm:w-auto">
+                        <button
+                            onClick={handleAppStore}
+                            className="flex items-center justify-center gap-2 px-6 py-3 bg-[#d2d2d2] border border-gray-400 rounded-lg hover:bg-[#dfdbdb] w-[200px] sm:w-auto"
+                        >
                             <img src={appStore} alt="App Store" className="w-6" />
                             App Store
                         </button>

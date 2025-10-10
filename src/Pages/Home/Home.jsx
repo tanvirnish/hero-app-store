@@ -1,18 +1,19 @@
 import React from 'react';
 import Banner from '../../Components/Banner/Banner';
-import AppDetails from '../AppDetails/AppDetails';
-import ErrorPage from '../ErrorPages/ErrorPage';
-import ErrorApp from '../ErrorApp/ErrorApp';
-import InstalledApps from '../Apps/Installed Apps/InstalledApps';
+import TrendingApps from './../../Components/TrendingApp/TrendingApps';
+import Loader from '../../Components/Loader/Loader';
+import useApps from '../../Hooks/useApps';
 
 const Home = () => {
+    const { apps, loading, error } = useApps();
+
+    if (loading) return <Loader />; 
+    if (error) return <p className="text-red-500 text-center mt-10">{error}</p>;
+
     return (
         <div>
-            {/* <InstalledApps></InstalledApps> */}
-            {/* <ErrorApp></ErrorApp> */}
-            {/* <ErrorPage></ErrorPage> */}
-            <Banner></Banner>
-            {/* <AppDetails></AppDetails> */}
+            <Banner />
+            <TrendingApps appsData={apps} />
         </div>
     );
 };

@@ -1,14 +1,409 @@
-[
+[ 
   {
-    "image": "https://cdn.example.com/app1.jpg",
+    "image": "https://i.pinimg.com/736x/1d/03/e5/1d03e5daf4591eb4188b7ee22fc7b7b9.jpg",
+    "title": "Fast Delivery",
+    "companyName": "QuickGo Logistics",
+    "id": 1,
+    "description": "Fast Delivery ensures rapid and reliable parcel delivery for personal and business users. Track your packages live, schedule pickups, and get instant delivery updates directly from the driver.",
+    "size": " 130 MB",
+    "reviews":" 154K",
+    "ratingAvg": 4.7,
+    "downloads": "1.8M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 5800 },
+      { "name": "5 star", "count": 9300 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/c8/a3/7b/c8a37b49a784287a8ef40fcad5294587.jpg",
+    "title": "Location",
+    "companyName": "GeoSense Technologies",
+    "id": 2,
+    "description": "Location is a smart GPS navigation and tracker app that helps users find nearby restaurants, hospitals, and fuel stations. It features live traffic updates, offline maps, and real-time location sharing for friends and family safety.",
+    "size": " 118 MB",
+    "reviews": " 9.8K",
+    "ratingAvg": 4.4,
+    "downloads": "2.1M",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 9700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/e9/dd/31/e9dd31eac187969920bf3b0bd0e36bb9.jpg",
+    "title": "Cash Receive",
+    "companyName": "PaySmart Co.",
+    "id": 3,
+    "description": "Cash Receive is a secure digital wallet that allows users to send and receive money instantly. It supports QR payments, mobile banking, and bill payments with advanced encryption to ensure complete safety of your transactions.",
+    "size":"  94 MB",
+    "reviews":" 226K",
+    "ratingAvg": 4.8,
+    "downloads": "3.4M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 7200 },
+      { "name": "5 star", "count": 12500 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/0e/c1/62/0ec162eee99c3dbbfcb293e29cddf127.jpg",
+    "title": "Daily Shop",
+    "companyName": "QuickMart Digital",
+    "id": 4,
+    "description": "Daily Shop is an online grocery and essentials delivery platform where users can order everything from vegetables to electronics. The app offers same-day delivery, order tracking, and secure online payment options.",
+    "size": " 142 MB",
+    "reviews":" 194K",
+    "ratingAvg": 4.6,
+    "downloads": "2.9M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2200 },
+      { "name": "4 star", "count": 6700 },
+      { "name": "5 star", "count": 11200 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/cb/e6/3e/cbe63e85ea0a6d5b9881abda81fa7509.jpg",
+    "title": "Mail",
+    "companyName": "Connecto Inc.",
+    "id": 5,
+    "description": "Mail is a lightweight, secure, and modern email client designed for speed and productivity. It offers instant push notifications, spam detection, and AI-based smart categorization for personal and business accounts.",
+    "size": " 110 MB",
+    "reviews":" 154K",
+    "ratingAvg": 4.3,
+    "downloads": "1.7M",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2600 },
+      { "name": "4 star", "count": 5600 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/28/e9/8d/28e98db1b721b7a07a4affcc9bda6d84.jpg",
+    "title": "Robo Game",
+    "companyName": "HyperEdge Games",
+    "id": 6,
+    "description": "Robo Game is a futuristic action game where players build and control robots in epic battles. The game features realistic graphics, online multiplayer mode, and endless customization options to create the ultimate fighting machine.",
+    "size": " 350 MB",
+    "reviews":" 385K",
+    "ratingAvg": 4.9,
+    "downloads": "5.3M",
+    "ratings": [
+      { "name": "1 star", "count": 800 },
+      { "name": "2 star", "count": 1000 },
+      { "name": "3 star", "count": 2400 },
+      { "name": "4 star", "count": 7600 },
+      { "name": "5 star", "count": 26700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/13/f4/e5/13f4e5a2a02d7328343e743c43f7d7c4.jpg",
+    "title": "Drawing",
+    "companyName": "Artify Studio",
+    "id": 7,
+    "description": "Drawing is a creative app that lets users sketch, paint, and design using professional-grade brushes and tools. It supports layers, color blending, and vector export, making it perfect for both beginners and digital artists.",
+    "size": " 175 MB",
+    "reviews":" 211K",
+    "ratingAvg": 4.5,
+    "downloads": "2.5M",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 6100 },
+      { "name": "5 star", "count": 10700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/77/27/89/77278961fedc10edf4b8dd6ea1a89f80.jpg",
+    "title": "Chess",
+    "companyName": "FunPlay Games",
+    "id": 8,
+    "description": "Chess brings the classic board game experience to your phone with stunning visuals and multiplayer support. Play online with friends, join tournaments, or challenge global players in real-time.",
+    "size":"  96 MB",
+    "reviews":" 325K",
+    "ratingAvg": 4.7,
+    "downloads": "4.8M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 2100 },
+      { "name": "4 star", "count": 7600 },
+      { "name": "5 star", "count": 21600 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/37/f1/33/37f13363a7af52749e985af6dd37fd4a.jpg",
+    "title": "Gift Shop",
+    "companyName": "WishCart",
+    "id": 9,
+    "description": "Gift Shop is a one-stop destination for personalized and unique gifts. Choose from thousands of products, customize them, and send surprises to your loved ones. The app offers same-day delivery and festive discounts.",
+    "size": " 133 MB",
+    "reviews":" 147K",
+    "ratingAvg": 4.4,
+    "downloads": "1.9M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 800 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 5400 },
+      { "name": "5 star", "count": 10100 }
+    ]
+  },
+  {"image": "https://i.pinimg.com/736x/49/e4/90/49e490169e1a3fa1f2cccc70bd80ab90.jpg",
+    "title": "Education",
+    "companyName": "Edu Bright Labs",
+    "id": 10,
+    "description": "Education is an interactive learning app that offers online courses, quizzes, and video tutorials for students of all ages. It includes AI-based progress tracking, personalized lessons, and a virtual classroom where students can ask questions and get instant feedback.",
+    "size": " 122 MB",
+    "reviews": " 134K",
+    "ratingAvg": 4.2,
+    "downloads": "1.4M",
+    "ratings": [
+      { "name": "1 star", "count": 700 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2000 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 5600 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/29/43/29/29432943bbad49c58dcdc343e0d168cf.jpg",
+    "title": "News",
+    "companyName": "DailyInfo Network",
+    "id": 11,
+    "description": "News keeps you informed with the latest national and international headlines. Enjoy a clean, ad-free interface, customizable news categories, and AI-driven summaries for faster reading.",
+    "size":"  80 MB",
+    "reviews":" 124K",
+    "ratingAvg": 4.5,
+    "downloads": "2.3M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 8900 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/24/cd/14/24cd1479e092aaa02c6260a7d5915d8c.jpg",
+    "title": "Hlw Doctor",
+    "companyName": "Healthify Care",
+    "id": 12,
+    "description": "Hlw Doctor connects patients with certified doctors for instant online consultations. Users can book appointments, upload prescriptions, and receive digital reports—all from the comfort of home.",
+    "size": " 140 MB",
+    "reviews":" 175K",
+    "ratingAvg": 4.8,
+    "downloads": "2.6M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1700 },
+      { "name": "4 star", "count": 6200 },
+      { "name": "5 star", "count": 10800 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/a8/91/a1/a891a1220611646fccf55c398263498e.jpg",
+    "title": "Remainder",
+    "companyName": "TimeWise Tools",
+    "id": 13,
+    "description": "Remainder helps users stay on track with smart notifications and voice-based reminders. It syncs with Google Calendar and supports recurring events for daily, weekly, and monthly schedules.",
+    "size":"  73 MB",
+    "reviews": " 84.8K",
+    "ratingAvg": 4.3,
+    "downloads": "9M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1500 },
+      { "name": "4 star", "count": 3900 },
+      { "name": "5 star", "count": 4400 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/b9/b3/88/b9b3880d9de25617b7833ff2d419e3d0.jpg",
+    "title": "Bus Ticket",
+    "companyName": "TravelNow Ltd.",
+    "id": 14,
+    "description": "Bus Ticket allows passengers to book and manage intercity trips easily. The app provides seat selection, e-ticket generation, and real-time bus tracking for a smoother travel experience.",
+    "size":"  98 MB",
+    "reviews":" 112K",
+    "ratingAvg": 4.5,
+    "downloads": "1.1M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4800 },
+      { "name": "5 star", "count": 6400 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/60/8e/53/608e53e73f624136452dd091293375f8.jpg",
+    "title": "Home Made",
+    "companyName": "CookNest",
+    "id": 15,
+    "description": "Home Made connects food lovers with home chefs who prepare authentic, fresh meals daily. Users can order homemade food nearby and support local cooks from their community.",
+    "size": " 125 MB",
+    "reviews": " 976K",
+    "ratingAvg": 4.6,
+    "downloads": "1.3M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 5000 },
+      { "name": "5 star", "count": 7100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/af/78/be/af78be849332d991e4b409d20ee1cb6f.jpg",
+    "title": "Buy Car",
+    "companyName": "AutoZone",
+    "id": 16,
+    "description": "Buy Car simplifies vehicle buying and selling by offering verified listings, price comparisons, and inspection reports. Users can also apply for car loans directly through the app.",
+    "size": " 150 MB",
+    "reviews":" 102K",
+    "ratingAvg": 4.4,
+    "downloads": "1.5M",
+    "ratings": [
+      { "name": "1 star", "count": 500 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1900 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 4900 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/ab/ed/f5/abedf520cd1384463835e088bb910215.jpg",
+    "title": "Recipe",
+    "companyName": "ChefBook",
+    "id": 17,
+    "description": "Recipe brings thousands of global cuisines with step-by-step cooking tutorials. The app features ingredient filters, meal planners, and video lessons from top chefs.",
+    "size":"  89 MB",
+    "reviews":" 145K",
+    "ratingAvg": 4.8,
+    "downloads": "2.8M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 400 },
+      { "name": "3 star", "count": 1200 },
+      { "name": "4 star", "count": 4600 },
+      { "name": "5 star", "count": 10100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/1200x/c4/40/0f/c4400f1f2c8441cb7c6eea6844a79135.jpg",
+    "title": "Burger World",
+    "companyName": "FoodHeaven",
+    "id": 18,
+    "description": "Burger World is a food delivery app specializing in gourmet burgers. Users can explore menus, customize orders, and enjoy exclusive discounts on combos and beverages.",
+    "size": " 120 MB",
+    "reviews":" 385K",
+    "ratingAvg": 4.5,
+    "downloads": "1.1M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 5400 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/4e/fa/cf/4efacf2b0cf9bfcf8862dc81a6d5da1a.jpg",
+    "title": "4K Image",
+    "companyName": "UltraPix",
+    "id": 19,
+    "description": "4K Image provides a massive library of ultra-high-resolution wallpapers. Users can explore categories like nature, space, and architecture, and download images for free.",
+    "size": " 135 MB",
+    "reviews":" 172K",
+    "ratingAvg": 4.9,
+    "downloads": "3.2M",
+    "ratings": [
+      { "name": "1 star", "count": 200 },
+      { "name": "2 star", "count": 500 },
+      { "name": "3 star", "count": 1300 },
+      { "name": "4 star", "count": 5100 },
+      { "name": "5 star", "count": 10100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/34/a6/a8/34a6a8dfa62f6d7df10a7b956883776d.jpg",
+    "title": "Help Line",
+    "companyName": "SupportPlus",
+    "id": 20,
+    "description": "Help Line is a 24/7 assistance platform where users can instantly contact verified professionals for emergency or advisory help. It covers topics like health, legal, and technical support.",
+    "size": " 100 MB",
+    "reviews":" 105K",
+    "ratingAvg": 4.4,
+    "downloads": "12M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1600 },
+      { "name": "4 star", "count": 4200 },
+      { "name": "5 star", "count": 5800 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/b1/ff/4d/b1ff4dcf407b4ce9fa20043d925dd1a6.jpg",
+    "title": "Fitness Hub",
+    "companyName": "ActiveLife",
+    "id": 21,
+    "description": "Fitness Hub offers workout routines, diet plans, and progress tracking tools for users of all fitness levels. The app features video guidance, daily challenges, and smart notifications.",
+    "size": " 180 MB",
+    "reviews":" 203K",
+    "ratingAvg": 4.8,
+    "downloads": "2.9M",
+    "ratings": [
+      { "name": "1 star", "count": 400 },
+      { "name": "2 star", "count": 600 },
+      { "name": "3 star", "count": 1400 },
+      { "name": "4 star", "count": 6400 },
+      { "name": "5 star", "count": 11500 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/2d/09/7c/2d097c9829d8aa6ed5cbaea0ec753609.jpg",
+    "title": "Travel Book",
+    "companyName": "GlobeTrek",
+    "id": 22,
+    "description": "Travel Book helps adventurers plan trips, explore destinations, and find the best hotels and attractions. It includes offline travel guides, photo journals, and AI itinerary suggestions.",
+    "size": " 165 MB",
+    "reviews":" 134K",
+    "ratingAvg": 4.7,
+    "downloads": "1.7M",
+    "ratings": [
+      { "name": "1 star", "count": 300 },
+      { "name": "2 star", "count": 700 },
+      { "name": "3 star", "count": 1800 },
+      { "name": "4 star", "count": 4900 },
+      { "name": "5 star", "count": 8700 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/b2/a5/52/b2a5521ecb5eb3e61db255a677cb56c5.jpg",
     "title": "PixelMaster Pro",
     "companyName": "Visionary Labs",
-    "id": 1,
+    "id": 23,
     "description": "PixelMaster Pro is an advanced photo editing application designed for both beginners and professionals. It features a powerful AI-based retouch system, one-tap color correction, and layer-based editing tools. Users can easily enhance portraits, remove backgrounds, and add cinematic filters. The intuitive UI ensures a smooth workflow even on low-end devices.",
-    "size": 145,
-    "reviews": 24100,
+    "size": " 145 MB",
+    "reviews":" 241K",
     "ratingAvg": 4.6,
-    "downloads": 520000,
+    "downloads": "2M",
     "ratings": [
       { "name": "1 star", "count": 300 },
       { "name": "2 star", "count": 600 },
@@ -18,15 +413,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app2.jpg",
+    "image": "https://i.pinimg.com/1200x/97/85/e7/9785e7a154ef1a6b8a5ca20c7b055379.jpg",
     "title": "TaskFlow Manager",
     "companyName": "CodeSphere Inc.",
-    "id": 2,
+    "id": 24,
     "description": "TaskFlow Manager is a productivity app built to simplify team collaboration and personal task management. It allows users to create boards, assign tasks, set deadlines, and track real-time progress. The built-in analytics dashboard helps monitor productivity trends and improve workflow efficiency. It integrates seamlessly with Slack, Google Calendar, and Trello.",
-    "size": 82,
-    "reviews": 18900,
+    "size":"  82 MB",
+    "reviews":" 189K",
     "ratingAvg": 4.4,
-    "downloads": 410000,
+    "downloads": "5M",
     "ratings": [
       { "name": "1 star", "count": 500 },
       { "name": "2 star", "count": 1000 },
@@ -36,15 +431,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app3.jpg",
+    "image": "https://i.pinimg.com/736x/a2/dd/cf/a2ddcf5f05089e7023f00c1320fb4360.jpg",
     "title": "FitTrack Daily",
     "companyName": "ActiveWorks",
-    "id": 3,
+    "id": 25,
     "description": "FitTrack Daily helps users maintain a healthy lifestyle through smart tracking and personalized workout plans. It offers detailed fitness analytics, calorie tracking, water reminders, and guided yoga sessions. The app syncs with wearable devices to monitor steps, sleep, and heart rate. It also includes a community section for motivation and progress sharing.",
-    "size": 120,
-    "reviews": 35600,
+    "size": " 120 MB",
+    "reviews":" 356K",
     "ratingAvg": 4.7,
-    "downloads": 780000,
+    "downloads": "6M",
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 900 },
@@ -54,15 +449,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app4.jpg",
-    "title": "NoteEase",
+    "image": "https://i.pinimg.com/736x/08/a8/98/08a898539d8b38f5b6392f0725e79bed.jpg",
+    "title": "MindSpace Notebook",
     "companyName": "MindSpace Studio",
-    "id": 4,
+    "id": 26,
     "description": "NoteEase is a modern digital notebook app that lets users take beautiful, organized notes effortlessly. It supports handwriting, voice memos, and cloud sync. The app’s advanced search feature allows instant access to any note by keyword or tag. With elegant themes, offline mode, and end-to-end encryption, it’s perfect for students and professionals alike.",
-    "size": 68,
-    "reviews": 16700,
+    "size":"  68 MB",
+    "reviews":" 167K",
     "ratingAvg": 4.5,
-    "downloads": 340000,
+    "downloads": "10M",
     "ratings": [
       { "name": "1 star", "count": 200 },
       { "name": "2 star", "count": 700 },
@@ -72,15 +467,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app5.jpg",
+    "image": "https://i.pinimg.com/736x/21/1d/20/211d2075912254619ef9be003de76bc0.jpg",
     "title": "LangMaster AI",
     "companyName": "LinguaSoft",
-    "id": 5,
+    "id": 27,
     "description": "LangMaster AI is an intelligent language learning app that adapts to your skill level using real-time speech recognition. It offers personalized lessons, pronunciation correction, and conversation simulations. The app supports 15+ languages, including English, Spanish, and Japanese. Interactive quizzes and gamified challenges keep learning fun and engaging.",
-    "size": 156,
-    "reviews": 29800,
+    "size": " 156 MB",
+    "reviews":" 298K",
     "ratingAvg": 4.8,
-    "downloads": 910000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 500 },
       { "name": "2 star", "count": 700 },
@@ -90,15 +485,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app6.jpg",
+    "image": "https://i.pinimg.com/736x/e0/70/66/e070669f352a69de724d4b9ddf4b87db.jpg",
     "title": "SoundZen Relax",
     "companyName": "CalmCore Media",
-    "id": 6,
+    "id": 28,
     "description": "SoundZen Relax provides a curated collection of ambient music, nature sounds, and guided meditation sessions to help users reduce stress and improve sleep quality. The app features a mood-based playlist generator and customizable timers. It’s designed for meditation, studying, and focus sessions with a minimal, soothing interface.",
-    "size": 104,
-    "reviews": 21000,
+    "size": " 104 MB",
+    "reviews":" 210K",
     "ratingAvg": 4.6,
-    "downloads": 560000,
+    "downloads": "3M",
     "ratings": [
       { "name": "1 star", "count": 400 },
       { "name": "2 star", "count": 800 },
@@ -108,15 +503,15 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app7.jpg",
+    "image": "https://i.pinimg.com/1200x/e1/07/4c/e1074c78cd5b1c6f0c081edb1024c613.jpg",
     "title": "FinancePro Tracker",
     "companyName": "Finlytics",
-    "id": 7,
+    "id": 29,
     "description": "FinancePro Tracker is a comprehensive expense management tool that helps users take control of their personal and business finances. It provides category-based budgeting, automatic expense tracking via bank sync, and smart insights to optimize spending. Users can export reports in PDF or Excel and get monthly summaries of their financial habits.",
-    "size": 93,
-    "reviews": 17800,
+    "size":"  93 MB",
+    "reviews":" 178K",
     "ratingAvg": 4.3,
-    "downloads": 390000,
+    "downloads":"8M",
     "ratings": [
       { "name": "1 star", "count": 700 },
       { "name": "2 star", "count": 1100 },
@@ -126,15 +521,51 @@
     ]
   },
   {
-    "image": "https://cdn.example.com/app8.jpg",
+    "image": "https://i.pinimg.com/736x/ec/5e/81/ec5e81dbc66d3accced0d50eca22f6b5.jpg",
     "title": "GameBoostX",
-    "companyName": "HyperEdge Tech",
-    "id": 8,
+    "companyName": "GameBoostX Studios",
+    "id": 30,
     "description": "GameBoostX is a mobile performance optimizer built for gamers. It enhances system speed, clears background junk, and ensures smoother FPS in heavy games like PUBG and COD Mobile. The app includes a real-time temperature monitor, RAM cleaner, and GPU tuner. It’s a must-have for gamers seeking peak performance and zero lag.",
-    "size": 72,
-    "reviews": 26500,
+    "size":"  72 MB",
+    "reviews":" 265K",
     "ratingAvg": 4.7,
-    "downloads": 830000,
+    "downloads":"2M",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 8200 },
+      { "name": "5 star", "count": 14100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/ec/2f/92/ec2f92c885d470292c29837c9278caaa.jpg",
+    "title": "DesingX Pro",
+    "companyName": "GameBoostX Studios",
+    "id": 31,
+    "description": "DesingX Pro is a powerful design tool tailored for mobile users. It offers a wide range of features including vector editing, layer management, and a rich library of templates and assets. The app is optimized for touch interactions, making it easy to create stunning graphics on the go.",
+    "size":"  72 MB",
+    "reviews": " 765K",
+    "ratingAvg": 4.7,
+    "downloads":"21M",
+    "ratings": [
+      { "name": "1 star", "count": 600 },
+      { "name": "2 star", "count": 900 },
+      { "name": "3 star", "count": 2700 },
+      { "name": "4 star", "count": 8200 },
+      { "name": "5 star", "count": 14100 }
+    ]
+  },
+  {
+    "image": "https://i.pinimg.com/736x/b9/18/8b/b9188bc3ccd27b077b40978a8a931cdb.jpg",
+    "title": "MusicPro AI",
+    "companyName": "MusicPro Studios",
+    "id": 32,
+    "description": "MusicPro AI is an advanced music creation tool that leverages artificial intelligence to help users compose, edit, and produce high-quality music tracks. With features like automated melody generation, beat matching, and a vast library of samples, it’s perfect for both amateur musicians and seasoned producers.",
+    "size":"  72 MB",
+    "reviews":" 265K",
+    "ratingAvg": 4.7,
+    "downloads":"2M",
     "ratings": [
       { "name": "1 star", "count": 600 },
       { "name": "2 star", "count": 900 },
@@ -143,4 +574,5 @@
       { "name": "5 star", "count": 14100 }
     ]
   }
+  
 ]

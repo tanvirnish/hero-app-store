@@ -1,10 +1,8 @@
-
-
 import React from 'react';
 
 const Footer = () => {
     return (
-        <footer className="bg-[#001931] text-white mt-20">
+        <footer className="bg-[#001931] text-white mt-5">
         <div className="lg:w-[1200px] mx-auto">
             <div className="px-4 py-12 grid grid-cols-1 md:grid-cols-5 gap-8 border-b border-gray-600">
 

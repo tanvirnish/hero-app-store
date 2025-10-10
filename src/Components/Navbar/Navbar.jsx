@@ -1,41 +1,157 @@
-import React from 'react';
-import image from '../../assets/github.png'
-import logoPng from '../../assets/logo.png'
+// import React from 'react';
+// import image from '../../assets/github.png';
+// import logoPng from '../../assets/logo.png';
+// import { Link,NavLink } from 'react-router'; 
+
+// const Navbar = () => {
+//     const navLinkClasses = ({ isActive }) =>
+//         isActive
+//             ? "text-transparent bg-clip-text bg-gradient-to-l from-[#9f62f2] to-[#632ee3] border-b-2 border-[#632ee3] pb-1 font-semibold"
+//             : "text-gray-700 hover:text-[#632ee3] transition-colors font-medium";
+
+//     const links = (
+//         <ul className="flex gap-4 items-center">
+//             <li>
+//                 <NavLink to="/" className={navLinkClasses}>
+//                     Home
+//                 </NavLink>
+//             </li>
+//             <li>
+//                 <NavLink to="/apps" className={navLinkClasses}>
+//                     Apps
+//                 </NavLink>
+//             </li>
+//             <li>
+//                 <NavLink to="/installation" className={navLinkClasses}>
+//                     Installation
+//                 </NavLink>
+//             </li>
+//         </ul>
+//     );
+
+//     return (
+//         <div className="shadow-sm bg-white">
+//             <div className="navbar bg-base-100 lg:w-[1200px] mx-auto">
+   
+//                 <div className="navbar-start">
+//                     <Link to='/'> <a className="flex items-center gap-2 font-bold text-2xl">
+//                         <img className='w-6 h-6' src={logoPng} alt="" />
+//                         <span className='bg-gradient-to-l from-[#9f62f2] to-[#5019cf] text-transparent bg-clip-text'>
+//                             HERO.IO
+//                         </span>
+//                     </a></Link>
+//                 </div>
+
+
+//                 <div className="navbar-center hidden lg:flex">
+//                     {links}
+//                 </div>
+
+//                 <div className="navbar-end">
+//                     <a className="bg-gradient-to-l from-[#9f62f2] to-[#632ee3] flex p-2 rounded-lg text-white font-semibold">
+//                         <span>
+//                             <img className='h-5 w-5 mr-2' src={image} alt="" />
+//                         </span>
+//                         Contribute
+//                     </a>
+//                 </div>
+//             </div>
+//         </div>
+//     );
+// };
+
+// export default Navbar;
+
+
+
+import React, { useState } from 'react';
+import image from '../../assets/github.png';
+import logoPng from '../../assets/logo.png';
+import { Link, NavLink, useNavigate } from 'react-router';
+
+import Loader from '../Loader/Loader';
+
 const Navbar = () => {
-    const links=<>
-        <li className='ml-2 link-text underline-offset-2'>Home</li>
-        <li className='ml-2'>Apps</li>
-        <li className='ml-2'>Installation</li>
-    </>
+    const [loading, setLoading] = useState(false);
+    const navigate = useNavigate();
+
+    const navLinkClasses = ({ isActive }) =>
+        isActive
+            ? "text-transparent bg-clip-text bg-gradient-to-l from-[#9f62f2] to-[#632ee3] border-b-2 border-[#632ee3] pb-1 font-semibold"
+            : "text-gray-700 hover:text-[#632ee3] transition-colors font-medium";
+
+    const links = (
+        <ul className="flex gap-4 items-center">
+            <li>
+                <NavLink to="/" className={navLinkClasses}>
+                    Home
+                </NavLink>
+            </li>
+            <li>
+                <NavLink to="/apps" className={navLinkClasses}>
+                    Apps
+                </NavLink>
+            </li>
+            <li>
+                <NavLink to="/installation" className={navLinkClasses}>
+                    Installation
+                </NavLink>
+            </li>
+        </ul>
+    );
+
+    const handleLogoClick = (e) => {
+        e.preventDefault();
+        setLoading(true);
+        setTimeout(() => {
+            setLoading(false);
+            navigate('/');
+        }, 200);
+    };
+
+    if (loading) {
+        return <Loader />;
+    }
+
     return (
         <div className="shadow-sm bg-white">
-
-        <div className="navbar bg-base-100 lg:w-[1200px] mx-auto">
-            <div className="navbar-start">
-                <div className="dropdown">
-                    <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
-                        <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
-                    </div>
-                    <ul
-                        tabIndex={0}
-                        className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-                        {links}
-                    </ul>
+            <div className="navbar bg-base-100 lg:w-[1200px] mx-auto">
+                <div className="navbar-start">
+          
+                    <a
+                        href="/"
+                        onClick={handleLogoClick}
+                        className="flex items-center gap-2 font-bold text-2xl cursor-pointer"
+                    >
+                        <img className='w-6 h-6' src={logoPng} alt="Logo" />
+                        <span className='bg-gradient-to-l from-[#9f62f2] to-[#5019cf] text-transparent bg-clip-text'>
+                            HERO.IO
+                        </span>
+                    </a>
                 </div>
-                    <a className=" flex items-center  gap-2 font-bold text-2xl"> <img className='w-6 h-6' src={logoPng} alt="" /><span className=' bg-gradient-to-l from-[#9f62f2] to-[#5019cf] text-transparent bg-clip-text'>HERO.IO</span></a>
-            </div>
-            <div className="navbar-center hidden lg:flex">
-                <ul className="menu menu-horizontal px-1">
-                    
+
+                <div className="navbar-center hidden lg:flex">
                     {links}
-                </ul>
+                </div>
+
+                <div className="navbar-end">
+                    <a
+                        href="https://github.com/tanvirnish"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="bg-gradient-to-l from-[#9f62f2] to-[#632ee3] flex p-2 rounded-lg text-white font-semibold"
+                    >
+                        <span>
+                            <img className='h-5 w-5 mr-2' src={image} alt="Contribute" />
+                        </span>
+                        Contribute
+                    </a>
+                </div>
+
             </div>
-            <div className="navbar-end">
-                <a className="bg-gradient-to-l from-[#9f62f2] to-[#632ee3] flex p-2 rounded-lg text-white font-semibold"><span><img className='h-5 w-5 mr-2' src={image} alt="" /></span>Contribute</a>
-            </div>
-        </div>
         </div>
     );
 };
 
 export default Navbar;
+

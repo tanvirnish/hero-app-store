@@ -4,9 +4,11 @@ import Navbar from '../../Components/Navbar/Navbar';
 
 const Root = () => {
     return (
-        <div className=' bg-[#e2dcdcce]'>
+        <div className=' bg-[#e2dcdcce] flex flex-col min-h-screen'>
             <Navbar></Navbar>
-            <Outlet></Outlet>
+            <div className='flex-1 '>
+                <Outlet></Outlet>
+            </div>
             <Footer></Footer>
            
         </div>
